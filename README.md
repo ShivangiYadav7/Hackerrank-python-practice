@@ -35,8 +35,19 @@ All values are space-padded to match the width of the binary representation of `
     3     3     3    11
     4     4     4   100
     5     5     5   101
+```
 
----
 
-### Ek Chhoti Tip GitHub Portfolio ke liye:
-Har ek HackerRank problem ke liye alag-alag repository banane ke bajaye, ek hi repository banayein (jaise **`HackerRank-Python-Solutions`**) aur uske andar saari `.py` files (jaise `string_formatting.py`, `mutations.py`, etc.) daalti jayein. Isse aapki GitHub profile zyada organized aur professional dikhegi!
+
+### Alphabet Rangoli
+- **Problem:** Print an alphabet rangoli of a given size `N` (`0 < N < 27`) where the center has `'a'` and the letters expand symmetrically outward with `-` padding.
+- **Concepts Used:** `string.ascii_lowercase`, string slicing (`[::-1]`, `[1:]`), `"-".join()`, `.center()`, and list reversal.
+- **Example Output (`size = 3`):**
+```text
+----c----
+--c-b-c--
+c-b-a-b-c
+--c-b-c--
+----c----
+
+```
